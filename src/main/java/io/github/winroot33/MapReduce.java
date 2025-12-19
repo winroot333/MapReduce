@@ -18,12 +18,13 @@ public class MapReduce {
 
     /**
      * Конструктор с необходимыми значениями
-     * @param workerCount Количество потоков воркеров которые будут создаваться
-     * @param inputFiles Список входных файлы для обработки, в виде списка с их именами
-     * @param resultFile Имя файла куда будет записан файл с результатом выполнения
+     *
+     * @param workerCount       Количество потоков воркеров которые будут создаваться
+     * @param inputFiles        Список входных файлы для обработки, в виде списка с их именами
+     * @param resultFile        Имя файла куда будет записан файл с результатом выполнения
      * @param reduceBucketCount Количество бакетов на которые будет разделен каждый файл
-     * @param mapFunction Пользовательская Map функция
-     * @param reduceFunction Пользовательская Reduce функция
+     * @param mapFunction       Пользовательская Map функция
+     * @param reduceFunction    Пользовательская Reduce функция
      */
     public MapReduce(int workerCount, List<String> inputFiles, String resultFile,
                      int reduceBucketCount, MapTask mapFunction, ReduceTask reduceFunction) {

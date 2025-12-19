@@ -33,10 +33,10 @@ public class Main {
         };
 
         MapReduce mapReduce = new MapReduce(
-                3,
+                5,
                 files,
                 "./files/result.txt",
-                66,
+                15,
                 wordCountMap,
                 wordCountReduce
         );
