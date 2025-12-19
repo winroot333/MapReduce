@@ -42,7 +42,7 @@ public class MapWorkTask implements Runnable {
             coordinator.completeMapTask(taskId, outputFiles);
 
         } catch (Exception e) {
-            e.printStackTrace();
+            System.err.println("Error completing Map task: " + e.getMessage());
         }
     }
 

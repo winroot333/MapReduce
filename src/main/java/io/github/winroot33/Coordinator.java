@@ -122,7 +122,7 @@ public class Coordinator {
             cleanupTempFiles();
 
         } catch (IOException e) {
-            e.printStackTrace();
+            System.err.println("Error while merging results: " + e.getMessage());
         }
     }
 
